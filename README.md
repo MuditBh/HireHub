@@ -1,19 +1,58 @@
 # HRMS - Human Resource Management System (Spring Boot)
+# HireHub 🚧
 
-This is a learning/full-skeleton HRMS project built with Java 17 and Spring Boot.
+## 📌 Overview
+HireHub (HRMS - Human Resource Management System) is a **Java 17 + Spring Boot** learning project.  
+It started as a simple HRMS skeleton project and is being gradually evolved into a more complete **Recruitment & Talent Management platform**.
 
-## How to run
+---
 
-1. Import the project into IntelliJ as a Maven project.
-2. Run `HrmsApplication` (src/main/java/com/example/hrms/HrmsApplication.java).
-3. H2 console: http://localhost:8080/h2-console (JDBC URL: jdbc:h2:mem:hrmsdb)
+## ▶️ How to Run
+1. Import the project into **IntelliJ IDEA** as a Maven project.
+2. Run the main class:  
+src/main/java/com/example/hrms/HrmsApplication.java
+3. Open the **H2 Database Console**:  
+[http://localhost:8080/h2-console](http://localhost:8080/h2-console)  
+- JDBC URL: `jdbc:h2:mem:hrmsdb`  
+- User: `sa`  
+- Password: *(leave empty)*  
 
-## Modules included
+---
 
-- Candidate, Employer, City, JobPosition, JobAdvertisement, JobApplication
-- DTOs, Requests, Validation, Global Exception Handler, Core Result wrapper classes
+## ✅ Current Modules
+- **Candidate** – register & list candidates
+- **Employer** – register & list employers
+- **City** – manage cities
+- **Job Position** – manage job roles
+- **Job Advertisement** – create & list job ads
+- **Job Application** – apply to job ads
 
-## Notes
+---
 
-- Uses H2 in-memory DB. To persist, switch to PostgreSQL and update application.properties.
-- Lombok is used; enable annotation processing in IntelliJ preferences.
+## ⚙️ Architecture & Features
+- REST API with Spring Boot 3  
+- **DTOs & Request objects** for clean data transfer  
+- **Validation** using Jakarta annotations  
+- **Global Exception Handling** with `@ControllerAdvice`  
+- **Core Result Wrappers** (`Result`, `DataResult`, `SuccessResult`, `ErrorResult`)  
+- **H2 in-memory DB** (can switch to PostgreSQL for persistence)  
+- **Lombok** for reducing boilerplate (⚠️ enable annotation processing in IntelliJ)  
+
+---
+
+## 🚀 Future Improvements (WIP)
+- 🔑 Authentication & Authorization (JWT login)  
+- 💾 PostgreSQL integration for persistence  
+- 🔍 Advanced job filtering (city, salary, position, etc.)  
+- 🛠 Admin dashboard APIs  
+- 🌐 React/Angular frontend integration  
+
+---
+
+## 📌 Status
+🚧 **Work in Progress** – This project is still in development.  
+It serves as both a **learning project** and a **skeleton** for future HR / Recruitment platforms.
+
+---
+
+👨‍💻 Built while learning **Spring Boot** 🚀
